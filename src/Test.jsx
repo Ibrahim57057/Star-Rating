@@ -8,5 +8,5 @@ import StarRating from "./StarRating";
          <StarRating color="blue" onSetRating = {setMovieRating}/>
         <p>This movie was rated {movieRating}</p>
        </div>
-    )
+    ) 
 }
